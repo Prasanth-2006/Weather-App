@@ -1,0 +1,127 @@
+body {
+    background-image: url('https://4kwallpapers.com/images/walls/thumbs_3t/19361.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll; /* Changed from fixed to scroll */
+    font-family: 'Satoshi', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    position: relative;
+}
+
+/* Add a pseudo-element for better background handling */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('https://4kwallpapers.com/images/walls/thumbs_3t/19361.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+#weather-container {
+    text-align: center;
+    color: #fff;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    z-index: 1;
+}
+
+.back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.back h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.back input {
+    width: 80%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.back input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.back input:focus {
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+}
+
+.back button {
+    width: 50%;
+    padding: 12px 20px;
+    font-size: 16px;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back button:hover {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4);
+}
+
+#temp-div, #weather-info, #hourly-forecast {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #fff;
+}
+
+#temp-div, #weather-info {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#temp-div p {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+#weather-info {
+    text-align: left;
+}
+
+#weather-info p {
+    margin: 10px 0;
+}
